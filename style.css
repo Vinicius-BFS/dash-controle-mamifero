@@ -1,0 +1,89 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  color: #333333;
+  background-color: #f2f2f2;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Barra superior (navbar) */
+.navbar {
+  background-color: #2780e3;
+  color: #ffffff;
+  height: 50px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar-brand {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+/* Layout em colunas */
+.dashboard-container {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Proporção original 650 / 350 */
+.column-left {
+  flex: 65;
+}
+
+.column-right {
+  flex: 35;
+}
+
+/* Cards dos componentes */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-title {
+  border-bottom: 1px solid #d7d7d7;
+  color: #666666;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 12px;
+}
+
+.card-body {
+  padding: 12px;
+  flex: 1;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+  body {
+    height: auto;
+  }
+
+  .dashboard-container {
+    flex-direction: column;
+  }
+}
