@@ -18,7 +18,7 @@ body {
 /* Barra superior (navbar) */
 .navbar {
   background-color: #2780e3;
-  color: #ffffff;
+  color: #e2e2e2;
   height: 50px;
   padding: 0 20px;
   display: flex;
